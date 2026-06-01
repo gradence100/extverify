@@ -1,0 +1,12 @@
+[build-system]
+requires = []
+build-backend = "_legacy"
+
+[project]
+name = "extverify"
+version = "1.0.0"
+description = "Verify external GitHub repo presence - check stars, descriptions, licenses, and cross-reference with local projects."
+requires-python = ">=3.7"
+
+[project.scripts]
+extverify = "extverify:main"
